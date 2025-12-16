@@ -1,6 +1,6 @@
 
 
-```markdown
+
 # LLaMA QLoRA Finetuning Experiments / LLaMA QLoRA 微调对话总结
 
 ## Project Overview / 项目概览
@@ -46,6 +46,6 @@ Fine-tuned LLaMA-3-8B model for dialogue summarization using QLoRA and PEFT tech
   `.gitignore` 配置已排除缓存、检查点和环境文件。
 ```
 
----
+
 
 
