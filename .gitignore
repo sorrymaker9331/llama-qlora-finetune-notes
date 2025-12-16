@@ -1,0 +1,25 @@
+
+# Python
+__pycache__/
+*.pyc
+
+# Conda
+miniconda3/
+conda_envs/
+
+# HuggingFace
+.cache/
+.huggingface/
+
+# Models & checkpoints
+*.bin
+*.pt
+*.safetensors
+peft-dialogue-summary-training/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
